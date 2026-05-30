@@ -249,7 +249,7 @@ export default function LadyJustice({ scrollProgress, isFinalTransition, isLoade
         }
       });
     }
-  }, [scene, goldMaterial, obsidianMaterial]);
+  }, [scene, goldMaterial, obsidianMaterial, whiteMarbleMaterial]);
 
   // Smooth out scroll transformations
   const targetRotation = useRef({ x: 0.1, y: 0, z: 0 });

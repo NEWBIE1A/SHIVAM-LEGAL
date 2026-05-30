@@ -182,7 +182,7 @@ export default function CanvasContainer({ scrollProgress, isFinalTransition, isL
 
         <Suspense fallback={null}>
           {/* Studio reflections environment map for bright gold & obsidian highlights */}
-          <Environment preset="studio" intensity={0.85} />
+          <Environment preset="studio" />
 
           {/* Elite Lighting Setup */}
           <CinematicLights isLoaded={isLoaded} />
